@@ -1,0 +1,22 @@
+
+{
+  "name": "PASCUCCI TRAINING ON",
+  "short_name": "TRAINING ON",
+  "description": "PASCUCCI Barista Training & Support",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F5F0",
+  "theme_color": "#242020",
+  "icons": [
+    {
+      "src": "./파스쿠치 트레이닝 온 아이콘.png",
+      "sizes": "1248x1248",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
